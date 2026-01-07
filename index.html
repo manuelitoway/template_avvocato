@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avvocato Penalista - Studio Legale</title>
+    <style>
+        body { margin:0; font-family: 'Georgia', serif; scroll-behavior: smooth; }
+        header { position: fixed; top:0; left:0; right:0; background:#0d0d0d; padding:15px; z-index:1000; box-shadow:0 2px 6px rgba(0,0,0,0.2); }
+        header nav a { color:#fff; margin: 0 15px; text-decoration:none; font-weight:bold; letter-spacing:0.5px; transition: color 0.3s ease; }
+        header nav a:hover { color:#c2a878; }
+        section { padding:100px 20px; }
+
+        .hero { background:url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f') center/cover no-repeat fixed; height:80vh; display:flex; align-items:center; justify-content:center; color:white; text-shadow:0 0 10px black; animation: fadeIn 2s ease-out; }
+
+        h1, h2 { animation: fadeInUp 1s ease both; }
+        @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+        @keyframes fadeInUp { from { opacity:0; transform:translateY(20px);} to { opacity:1; transform:translateY(0);} }
+
+        .contact-box { max-width:500px; margin:auto; }
+        form input, form textarea { width:100%; padding:10px; margin:8px 0; border:1px solid #ccc; border-radius:4px; }
+        form button { padding:10px 20px; border:none; background:#0d0d0d; color:white; cursor:pointer; border-radius:4px; transition: background 0.3s; }
+        form button:hover { background:#c2a878; color:#000; }
+        #whatsapp-btn { position: fixed; bottom:20px; right:20px; background:#25d366; color:white; padding:15px 18px; border-radius:50%; font-size:22px; text-decoration:none; box-shadow:0 2px 6px rgba(0,0,0,0.3); }
+        iframe { width:100%; height:300px; border:0; }
+        img { animation: fadeIn 1.5s ease-out; }
+
+        .card-service { background:#f5f5f5; padding:25px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-service:hover { transform: translateY(-8px); box-shadow:0 8px 25px rgba(0,0,0,0.18); }
+
+        @media(max-width:768px) {
+            header nav a { margin: 0 8px; font-size:14px; }
+            .hero { height:60vh; padding:20px; text-align:center; background-attachment:scroll; }
+            h1 { font-size:26px; }
+            h2 { font-size:22px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="nav">
+            <div class="logo">Studio Legale</div>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+            <div class="nav-links" id="navLinks">
+                <a href="#chi-sono">Chi Sono</a>
+                <a href="#mission">Mission e Valori</a>
+                <a href="#servizi">Servizi</a>
+                <a href="#dove-sono">Dove Sono</a>
+                <a href="#contatti">Contatti</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Studio Legale - Avvocato Penalista</h1>
+    </section>
+
+    <section id="chi-sono" style="background:#f5f5f5; padding:120px 20px;">
+        <div style="max-width:1100px; margin:auto; display:flex; flex-wrap:wrap; align-items:center; gap:40px;">
+            <div style="flex:1; min-width:280px; animation: fadeInUp 1s ease;">
+                <h2 style="font-size:32px; color:#0d0d0d; margin-bottom:20px;">Chi Sono</h2>
+                <p style="font-size:18px; line-height:1.6; color:#333;">
+                    Avvocato penalista con esperienza pluriennale nella difesa in procedimenti penali complessi, tutela dei diritti della persona e consulenze legali preventive. Lo Studio Legale offre un approccio riservato, competente e orientato alla strategia difensiva più efficace.
+                </p>
+            </div>
+            <div style="flex:1; min-width:280px; animation: fadeIn 1.5s ease;">
+                <div style="border-radius:10px; overflow:hidden; box-shadow:0 4px 20px rgba(0,0,0,0.15);">
+                    <img src="https://images.unsplash.com/photo-1596075780750-81249df16d35" alt="Studio legale professionale" style="width:100%; display:block;" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mission" style="background:white; padding:120px 20px; text-align:center;">
+        <h2 style="font-size:32px; margin-bottom:25px;">Mission e Valori dello Studio</h2>
+        <p style="font-size:18px; color:#444; max-width:900px; margin:auto; line-height:1.7;">
+            Lo Studio Legale si fonda su principi di integrità, competenza e dedizione assoluta alla tutela del cliente. Ogni caso viene affrontato con un approccio personalizzato, strategico e nel pieno rispetto della dignità della persona. La nostra missione è garantire una difesa solida, consapevole e costruita su analisi accurate e profonda conoscenza della normativa penale.
+        </p>
+    </section>
+
+    <section id="servizi" style="background:white; padding:120px 20px;">
+        <h2 style="text-align:center; font-size:32px; color:#0d0d0d; margin-bottom:40px;">Servizi di Diritto Penale</h2>
+        <div style="max-width:1200px; margin:auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:30px;">
+            <div class="card-service">
+                <h3 style="color:#0d0d0d; margin-bottom:10px;">Difesa Penale Completa</h3>
+                <p style="color:#444;">Assistenza in ogni fase del procedimento penale, dalla fase investigativa al dibattimento.</p>
+            </div>
+            <div class="card-service">
+                <h3 style="color:#0d0d0d; margin-bottom:10px;">Reati Contro la Persona</h3>
+                <p style="color:#444;">Tutela legale in casi di lesioni, minacce, percosse, stalking, diffamazione e altri reati personali.</p>
+            </div>
+            <div class="card-service">
+                <h3 style="color:#0d0d0d; margin-bottom:10px;">Reati Contro il Patrimonio</h3>
+                <p style="color:#444;">Difesa in procedimenti per furto, rapina, truffa, appropriazione indebita e altri reati patrimoniali.</p>
+            </div>
+            <div class="card-service">
+                <h3 style="color:#0d0d0d; margin-bottom:10px;">Reati Informatici</h3>
+                <p style="color:#444;">Assistenza qualificata in casi di frodi informatiche, accessi abusivi, phishing e violazioni digitali.</p>
+            </div>
+            <div class="card-service">
+                <h3 style="color:#0d0d0d; margin-bottom:10px;">Guida in Stato di Ebbrezza</h3>
+                <p style="color:#444;">Difesa specializzata nei procedimenti per guida in stato di ebbrezza o sotto sostanze stupefacenti.</p>
+            </div>
+            <div class="card-service">
+                <h3 style="color:#0d0d0d; margin-bottom:10px;">Consulenze Preventive</h3>
+                <p style="color:#444;">Consulenza strategica per prevenire rischi penali e tutelare la propria posizione.</p>
+            </div>
+            <div class="card-service">
+                <h3 style="color:#0d0d0d; margin-bottom:10px;">Consulenze Preventive</h3>
+                <p style="color:#444;">Consulenza strategica per prevenire rischi penali e tutelare la propria posizione.</p>
+            </div>
+            <div class="card-service">
+                <h3 style="color:#0d0d0d; margin-bottom:10px;">Consulenze Preventive</h3>
+                <p style="color:#444;">Consulenza strategica per prevenire rischi penali e tutelare la propria posizione.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="dove-sono">
+        <h2>Dove Sono</h2>
+        <p>Via Esempio 123, 00100 Roma (RM)</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2996.778563252594!2d12.492230315420312!3d41.89021427922159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f61a76d6e0!2sRoma!5e0!3m2!1sit!2sit!4v0000000000"></iframe>
+    </section>
+
+    <section id="contatti">
+        <h2>Contatti</h2>
+        <div class="contact-box">
+            <form>
+                <input type="text" placeholder="Nome" required />
+                <input type="email" placeholder="Email" required />
+                <textarea placeholder="Messaggio" rows="5" required></textarea>
+                <button type="submit">Invia</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="background:#0d0d0d; color:white; padding:40px 20px; text-align:center; margin-top:40px;">
+        © 2025 Studio Legale - Avvocato Penalista | Tutti i diritti riservati
+    </footer>
+
+    <a id="whatsapp-btn" href="https://wa.me/391234567890">💬</a>
+
+    <script>
+        function toggleMenu() {
+            var x = document.getElementById("navLinks");
+            x.classList.toggle("open");
+        }
+    </script>
+</body>
+</html>
